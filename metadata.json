@@ -1,0 +1,5 @@
+{
+  "name": "CajaFlow",
+  "description": "Control de caja diario con balances en múltiples monedas, registro de transacciones y reportes para WhatsApp.",
+  "requestFramePermissions": []
+}

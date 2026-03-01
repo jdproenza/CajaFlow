@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  /* Constant Safe Area variables (fallback) */
+  --sat: env(safe-area-inset-top);
+  --sar: env(safe-area-inset-right);
+  --sab: env(safe-area-inset-bottom);
+  --sal: env(safe-area-inset-left);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* Prevent scrolling rubber band effect on body */
+  overscroll-behavior-y: none;
+  /* Disable text selection for app-like feel */
+  -webkit-user-select: none;
+  user-select: none;
+  /* Make sure background is solid - slate 50 */
+  background-color: #f8fafc;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0f172a;
+    /* slate 900 */
+  }
+}
+
+/* Ensure the main container takes full height minus safe areas */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Utility to add safe area bottom to fixed elements */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Add extra padding to the bottom of lists so they don't get cut off by nav bars */
+.pb-nav-safe {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 80px);
+  /* 80px approx nav bar height */
+}
+
+/* Scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Marquee animation for alert bar */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 10s linear infinite;
+}

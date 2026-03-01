@@ -1,0 +1,11 @@
+src\views\TransactionFormView.tsx - 2026-02-25T21:24:54.874Z
+src\views\DashboardView.tsx - 2026-02-25T21:20:22.228Z
+src\views\SettingsView.tsx - 2026-02-25T21:05:36.199Z
+src\views\HistoryView.tsx - 2026-02-25T21:05:14.080Z
+src\views\ClosingView.tsx - 2026-02-25T21:04:43.800Z
+src\hooks\useTransactions.ts - 2026-02-25T20:51:47.859Z
+src\views\AuthView.tsx - 2026-02-25T16:33:56.447Z
+src\hooks\useOfflineSync.ts - 2026-02-25T16:32:12.967Z
+src\contexts\AuthContext.tsx - 2026-02-25T16:32:09.555Z
+src\views\LicenseActivationView.tsx - 2026-02-25T16:06:08.544Z
+src\views\SplashView.tsx - 2026-02-25T16:00:43.695Z
